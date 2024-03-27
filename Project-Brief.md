@@ -1,5 +1,3 @@
-# Project Brief
-
 Hacker News is a fantastic resource with a notoriously dated design. The internet is filled with [redesign concepts](https://whatpixel.com/hacker-news-redesigns/), [alternative UIs](https://blog.luke.lol/tech/hacker-news-alternatives/), and [UserStyles](https://userstyles.world/search?q=hacker+news). 
 
 _So why another one?_
