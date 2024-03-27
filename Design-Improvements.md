@@ -1,4 +1,4 @@
-<img width="800" alt="Hacker News Homepage Redesign" src="https://github.com/markbranly/hacker-news-modern-ui/assets/78463/6a5bb82d-497b-45d1-b084-5e1a6cba016d">
+<img width="896" alt="Hacker News Homepage with new design applied" src="https://github.com/markbranly/hacker-news-modern-ui/assets/78463/609213f5-b2f6-47fa-8225-de269f0c3d91">
 
 
 ## Submit Button
