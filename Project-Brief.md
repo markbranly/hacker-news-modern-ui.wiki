@@ -34,8 +34,11 @@ So while this project will yield a _more_ accessible Hacker News, it will not pr
 
 
 ### Brand Standards
-At this time, no published brand standards appear to be available. They will have to be inferred. 
 
+<img width="600" alt="image" src="https://github.com/markbranly/hacker-news-modern-ui/assets/78463/7ae56454-673b-4f0d-80cc-b69f086feb66">
+
+At this time, no published brand standards appear to be available. They will have to be inferred. 
+ 
 The brand standards appear to be deployed inconsistently. Note the two different, analogous, blue tones displayed on this blog post:
 https://www.ycombinator.com/blog/early-interviews-summer-2024
   
@@ -45,12 +48,16 @@ Considering that,
 
 This project will assume the former is the canonical blue for the brand, yielding the final palette:
 
-- Orange: `#f26522`
-- Blue: `#268bd2`
-- Yellow: `#d87606`
-- Gray: `#374151`
+- Orange: `#f26522` 
+- Blue: `#268bd2` 
+- Yellow: `#d87606` 
+- Gray: `#374151` 
+
 
 Y Combinators brand standards, as deployed, are not particularly accessible. This project will make use of [tints and shades of the color palette](https://maketintsandshades.com/#f26522,268bd2,d87606,374151,777777) to achieve acceptable contrast ratios where necessary. However, as much as possible, the design will adhere to the vibrant, airy, and clean feeling of the brand. 
+
+<img width="600" alt="image" src="https://github.com/markbranly/hacker-news-modern-ui/assets/78463/3f12fd0b-8113-4a79-b519-7c4c370b188e">
+
 
 
 ### Modern Pure CSS
