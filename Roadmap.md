@@ -9,7 +9,7 @@ Now that the design concept is implemented, the design will be extended to work 
 [Responsive Prototype Milestone](https://github.com/markbranly/hacker-news-modern-ui/milestone/2)
 
 ## v0.3: Accessibility
-Now that the design phase is over and working at any size, all Firefox users should have equal access to it, no matter their abilities. In this phase, we test for and tackle all the accessibility issues we can in the scope of this project. 
+Now that the design phase is over and working at any size, all Firefox users should have equal access to it, no matter their abilities. In this phase, we test for and tackle all the accessibility issues we can within the scope of this project. 
 
 [Accessibility Milestone](https://github.com/markbranly/hacker-news-modern-ui/milestone/1)
 
