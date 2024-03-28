@@ -4,7 +4,7 @@ A working prototype implementing the design concept. Firefox only. Some accessib
 [Design Prototype Milestone](https://github.com/markbranly/hacker-news-modern-ui/milestone/5)
 
 ## v0.2: Responsive 
-Now that the design concept phase, the design will be extended to work for browser windows of all sizes. The reason to tackle Responsive before Accessibility is because there is overlap. Users who zoom in 400% to read the site end up being served something closer to a mobile site. Again, still Firefox only. 
+Now that the design concept is implemented, the design will be extended to work for browser windows of all sizes. The reason to tackle Responsive before Accessibility is because there is overlap. Users who zoom in 400% to read the site end up being served something closer to a mobile site. Again, still Firefox only. 
 
 [Responsive Prototype Milestone](https://github.com/markbranly/hacker-news-modern-ui/milestone/2)
 
