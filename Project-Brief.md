@@ -61,4 +61,4 @@ Y Combinators brand standards, as deployed, are not particularly accessible. Thi
 
 
 ### Modern Pure CSS
-Due to the fact that the audience for this project is the intersection of Hacker News readers and UserStyles users, we can be fairly certain that anyone using it is on an up-to-date browser. That means that almost all cutting-edge CSS is on the table. This project will attempt to make maximize that very-rare opportunity to explore the future of CSS.  
+Due to the fact that the audience for this project is the intersection of Hacker News readers and UserStyles users, we can be fairly certain that anyone using it is on an up-to-date browser. That means that almost all cutting-edge CSS is on the table. This project will attempt to make the most of that very-rare opportunity to explore the future of CSS.  
